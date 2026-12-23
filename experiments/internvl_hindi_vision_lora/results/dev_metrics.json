@@ -1,0 +1,11 @@
+{
+    "language": "hi",
+    "phase": "dev",
+    "num_examples": 850,
+    "bert_score_f1": 0.505006,
+    "bert_score_precision": 0.478366,
+    "bert_score_recall": 0.537798,
+    "bleu": 0.4486,
+    "rouge_l": 0.090888,
+    "coverage": 1.0
+}
